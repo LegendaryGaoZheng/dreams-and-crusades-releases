@@ -1,7 +1,7 @@
 {
   "format": 1,
   "repository": "LegendaryGaoZheng/dreams-and-crusades-releases",
-  "version": "update-pilot-ac81899ecb31",
+  "version": "update-pilot-e720e9bed6ab",
   "objects": {
     "e72ead799054dee4b93e661dbe012a459817c9d0": {
       "size": 93,
@@ -51,17 +51,24 @@
       "urls": [
         "https://github.com/LegendaryGaoZheng/dreams-and-crusades-releases/releases/download/update-pilot-ac81899ecb31/update-probe.json"
       ]
+    },
+    "3e8a2f6362248808ac2afcfe995d0dd62bdbfe43": {
+      "size": 93,
+      "sha256": "58ce28c95a4f55704c9310054dd10baf3be0919a5c4624e900875819b63f8ad0",
+      "urls": [
+        "https://github.com/LegendaryGaoZheng/dreams-and-crusades-releases/releases/download/update-pilot-e720e9bed6ab/update-probe.json"
+      ]
     }
   },
   "bootstrap": {
-    "url": "https://github.com/LegendaryGaoZheng/dreams-and-crusades-releases/releases/download/update-pilot-ac81899ecb31/automodpack-mc1.21.1-neoforge-4.0.7-dsh2.jar",
-    "sha256": "3effc7e5adaf092b5bbe67f8fe1001a0f2a14f990039f9ec7db1296e72993072"
+    "url": "https://github.com/LegendaryGaoZheng/dreams-and-crusades-releases/releases/download/update-pilot-e720e9bed6ab/automodpack-mc1.21.1-neoforge-4.0.7-dsh2.jar",
+    "sha256": "946ad96aa0be3558f74a2670b3d86ee70dd0ff2ac84fbc9e43c169399e689f65"
   },
   "probe": {
     "path": "kubejs/assets/dream_expedition/update-probe.json",
     "size": 93,
-    "sha1": "ab99c02284178a812487e9f6f426a6b64feea925",
-    "sha256": "275f3854ac7b3a3447f4cb1f051a366b47df3ec4efa4982922f0431c1f841fb9",
-    "url": "https://github.com/LegendaryGaoZheng/dreams-and-crusades-releases/releases/download/update-pilot-ac81899ecb31/update-probe.json"
+    "sha1": "3e8a2f6362248808ac2afcfe995d0dd62bdbfe43",
+    "sha256": "58ce28c95a4f55704c9310054dd10baf3be0919a5c4624e900875819b63f8ad0",
+    "url": "https://github.com/LegendaryGaoZheng/dreams-and-crusades-releases/releases/download/update-pilot-e720e9bed6ab/update-probe.json"
   }
 }
