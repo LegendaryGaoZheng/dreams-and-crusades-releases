@@ -1,0 +1,30 @@
+{
+  "enabled": true,
+  "mode": "seasonal",
+  "startTick": 13000,
+  "windowTicks": 1200,
+  "durationTicks": 9600,
+  "intervalTicks": 2400,
+  "groupCap": 24,
+  "globalCap": 60,
+  "maxGroups": 2,
+  "minRadius": 64,
+  "maxRadius": 96,
+  "groupRadius": 96,
+  "spawnAttempts": 32,
+  "equipmentTier": 1,
+  "unitLevel": 1,
+  "bonusDropCap": 16,
+  "bonusDropChance": 0.35,
+  "excludedAreas": [
+    {
+      "dimension": "minecraft:overworld",
+      "x1": -2,
+      "y1": -40,
+      "z1": 960,
+      "x2": 95,
+      "y2": 200,
+      "z2": 1071
+    }
+  ]
+}
