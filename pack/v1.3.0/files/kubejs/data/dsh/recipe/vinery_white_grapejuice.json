@@ -1,0 +1,23 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "vinery:white_grape"
+    },
+    {
+      "item": "vinery:white_grape"
+    },
+    {
+      "item": "vinery:white_grape"
+    },
+    {
+      "item": "vinery:wine_bottle"
+    }
+  ],
+  "results": [
+    {
+      "id": "vinery:white_grapejuice",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_currency": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "numismatics:crown"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_currency"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "dsh_banknotes:cog_crown_down"
+    ]
+  }
+}

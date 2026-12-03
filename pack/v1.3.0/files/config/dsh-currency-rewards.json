@@ -1,0 +1,802 @@
+{
+  "enabled": true,
+  "starterAmount": 640,
+  "dailyAmount": 32,
+  "retryTicks": 100,
+  "growth": {
+    "minecraft:story/smelt_iron": {
+      "amount": 16,
+      "name": "获得铁锭"
+    },
+    "minecraft:story/mine_diamond": {
+      "amount": 32,
+      "name": "获得钻石"
+    },
+    "minecraft:story/enter_the_nether": {
+      "amount": 32,
+      "name": "进入下界"
+    },
+    "minecraft:adventure/hero_of_the_village": {
+      "amount": 64,
+      "name": "村庄英雄"
+    },
+    "minecraft:end/kill_dragon": {
+      "amount": 128,
+      "name": "击败末影龙"
+    },
+    "dsh_currency_rewards:first_meal": {
+      "amount": 16,
+      "name": "获得蔬菜汤"
+    },
+    "dsh_currency_rewards:first_press": {
+      "amount": 32,
+      "name": "获得机械压力机"
+    },
+    "dsh_currency_rewards:first_scroll": {
+      "amount": 32,
+      "name": "获得农夫卷轴"
+    }
+  },
+  "exploration": {
+    "minecraft:chests/simple_dungeon": {
+      "chance": 0.22,
+      "low": 2,
+      "high": 4
+    },
+    "minecraft:chests/abandoned_mineshaft": {
+      "chance": 0.22,
+      "low": 2,
+      "high": 4
+    },
+    "minecraft:chests/igloo_chest": {
+      "chance": 0.22,
+      "low": 2,
+      "high": 4
+    },
+    "minecraft:chests/shipwreck_map": {
+      "chance": 0.22,
+      "low": 2,
+      "high": 4
+    },
+    "minecraft:chests/shipwreck_supply": {
+      "chance": 0.22,
+      "low": 2,
+      "high": 4
+    },
+    "minecraft:chests/ruined_portal": {
+      "chance": 0.22,
+      "low": 2,
+      "high": 4
+    },
+    "minecraft:chests/underwater_ruin_small": {
+      "chance": 0.22,
+      "low": 2,
+      "high": 4
+    },
+    "minecraft:chests/shipwreck_treasure": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/desert_pyramid": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/jungle_temple": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/pillager_outpost": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/buried_treasure": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/stronghold_corridor": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/stronghold_crossing": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/underwater_ruin_big": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/trial_chambers/entrance": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/trial_chambers/corridor": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/trial_chambers/intersection": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/trial_chambers/intersection_barrel": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/trial_chambers/supply": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/nether_bridge": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/bastion_bridge": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/bastion_hoglin_stable": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/bastion_other": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "minecraft:chests/stronghold_library": {
+      "chance": 0.4,
+      "low": 8,
+      "high": 16
+    },
+    "minecraft:chests/ancient_city": {
+      "chance": 0.4,
+      "low": 8,
+      "high": 16
+    },
+    "minecraft:chests/ancient_city_ice_box": {
+      "chance": 0.4,
+      "low": 8,
+      "high": 16
+    },
+    "minecraft:chests/end_city_treasure": {
+      "chance": 0.4,
+      "low": 8,
+      "high": 16
+    },
+    "minecraft:chests/bastion_treasure": {
+      "chance": 0.4,
+      "low": 8,
+      "high": 16
+    },
+    "minecraft:chests/woodland_mansion": {
+      "chance": 0.4,
+      "low": 8,
+      "high": 16
+    },
+    "minecraft:chests/village/village_armorer": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_butcher": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_cartographer": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_desert_house": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_fisher": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_fletcher": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_mason": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_plains_house": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_savanna_house": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_shepherd": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_snowy_house": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_taiga_house": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_tannery": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_temple": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_toolsmith": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "minecraft:chests/village/village_weaponsmith": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "ctov:chests/village/village_badlands_house": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "ctov:chests/village/village_bakery": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "ctov:chests/village/village_beach_house": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "ctov:chests/village/village_farm": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "ctov:chests/village/village_forager": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "ctov:chests/village/village_jungle_house": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "ctov:chests/village/village_library": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "ctov:chests/village/village_mountain_house": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "ctov:chests/village/village_mushroom_house": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "ctov:chests/village/village_smith": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "ctov:chests/village/village_swamp_house": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "dream_expedition:chests/abandoned_outpost": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "dream_expedition:chests/camping_tent": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "dream_expedition:chests/mine_entrance": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "dream_expedition:chests/old_dock": {
+      "chance": 0.3,
+      "low": 4,
+      "high": 8
+    },
+    "veggiesdelight:chests/vd_wagon_desert": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "veggiesdelight:chests/vd_wagon_plains": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "veggiesdelight:chests/vd_wagon_savanna": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "veggiesdelight:chests/vd_wagon_snowy": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "veggiesdelight:chests/vd_wagon_taiga": {
+      "chance": 0.15,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/cabin_village/cabin_village": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/cabin_village/cabin_village_blacksmith": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/cabin_village/cabin_village_farmhouse": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/cabin_village/cabin_village_fisherman": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/cabin_village/cabin_village_fletcher": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/cabin_village/cabin_village_kitchen": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/cabin_village/cabin_village_leatherworker": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/cabin_village/cabin_village_mason": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/clockwork_village/clockwork_village": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/clockwork_village/clockwork_village_bedroom": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/clockwork_village/clockwork_village_blacksmith": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/clockwork_village/clockwork_village_farmhouse": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/clockwork_village/clockwork_village_fletcher": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/clockwork_village/clockwork_village_kitchen": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/clockwork_village/clockwork_village_leatherworker": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/clockwork_village/clockwork_village_library": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/kutcha_village/kutcha_village": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/kutcha_village/kutcha_village_bedroom": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/kutcha_village/kutcha_village_blacksmith": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/kutcha_village/kutcha_village_farmhouse": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/kutcha_village/kutcha_village_fisherman": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/kutcha_village/kutcha_village_kitchen": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/kutcha_village/kutcha_village_leatherworker": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/kutcha_village/kutcha_village_library": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/kutcha_village/kutcha_village_mason": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/marketstead_village/marketstead_village": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/marketstead_village/marketstead_village_bedroom": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/marketstead_village/marketstead_village_blacksmith": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/marketstead_village/marketstead_village_butcher": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/marketstead_village/marketstead_village_create": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/marketstead_village/marketstead_village_farmhouse": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/marketstead_village/marketstead_village_fisherman": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/marketstead_village/marketstead_village_fletcher": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/marketstead_village/marketstead_village_kitchen": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/marketstead_village/marketstead_village_leatherworker": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/marketstead_village/marketstead_village_library": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/marketstead_village/marketstead_village_mason": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mediterranean_village/mediterranean_village": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mediterranean_village/mediterranean_village_bedroom": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mediterranean_village/mediterranean_village_blacksmith": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mediterranean_village/mediterranean_village_butcher": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mediterranean_village/mediterranean_village_create": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mediterranean_village/mediterranean_village_farmhouse": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mediterranean_village/mediterranean_village_kitchen": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mediterranean_village/mediterranean_village_library": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/minka_village/minka_village_bedroom": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/minka_village/minka_village_blacksmith": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/minka_village/minka_village_farmhouse": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/minka_village/minka_village_fisherman": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/minka_village/minka_village_fletcher": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/minka_village/minka_village_kitchen": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/minka_village/minka_village_library": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mossy_mounds/mossy_mounds": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mossy_mounds/mossy_mounds_bedroom": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mossy_mounds/mossy_mounds_blacksmith": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mossy_mounds/mossy_mounds_farmhouse": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mossy_mounds/mossy_mounds_fisherman": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mossy_mounds/mossy_mounds_kitchen": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mossy_mounds/mossy_mounds_library": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/mossy_mounds/mossy_mounds_mason": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/oasis_village/oasis_village": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/oasis_village/oasis_village_bedroom": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/oasis_village/oasis_village_blacksmith": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/oasis_village/oasis_village_farmhouse": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/oasis_village/oasis_village_kitchen": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/oasis_village/oasis_village_leatherworker": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/oasis_village/oasis_village_library": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/tavern_village/tavern_village": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/tavern_village/tavern_village_bedroom": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/tavern_village/tavern_village_blacksmith": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/tavern_village/tavern_village_butcher": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/tavern_village/tavern_village_create": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/tavern_village/tavern_village_farmhouse": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/tavern_village/tavern_village_kitchen": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "integrated_villages:chests/tavern_village/tavern_village_library": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "dream_expedition:town_loot/cabin_village/house/cabin_village_armorer": {
+      "chance": 0.35,
+      "low": 4,
+      "high": 8
+    },
+    "dream_expedition:town_loot/cabin_village/house/cabin_village_weaponsmith": {
+      "chance": 0.35,
+      "low": 4,
+      "high": 8
+    },
+    "dream_expedition:town_loot/kutcha_village/house/kutcha_village_weaponsmith": {
+      "chance": 0.35,
+      "low": 4,
+      "high": 8
+    },
+    "dream_expedition:town_loot/mossy_mounds/house/mossy_mounds_armorer_bottom": {
+      "chance": 0.35,
+      "low": 4,
+      "high": 8
+    },
+    "dream_expedition:town_loot/minka_village/house/minka_village_manor": {
+      "chance": 0.35,
+      "low": 4,
+      "high": 8
+    },
+    "dream_expedition:town_loot/mediterranean_village/house/mediterranean_village_blacksmith": {
+      "chance": 0.35,
+      "low": 4,
+      "high": 8
+    },
+    "dream_expedition:town_loot/mediterranean_village/house/mediterranean_village_bakery": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "dream_expedition:town_loot/kutcha_village/house/kutcha_village_tavern": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "dream_expedition:town_loot/mossy_mounds/house/mossy_mounds_tavern": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "dream_expedition:town_loot/tavern_village/tavern/tavern_village_tavern": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    },
+    "dream_expedition:ltab_food/spruce/observatory": {
+      "chance": 0.2,
+      "low": 1,
+      "high": 3
+    }
+  }
+}

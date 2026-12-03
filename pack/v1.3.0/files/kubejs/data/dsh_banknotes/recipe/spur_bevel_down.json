@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "numismatics:bevel"
+    }
+  ],
+  "result": {
+    "id": "numismatics:spur",
+    "count": 8
+  }
+}
