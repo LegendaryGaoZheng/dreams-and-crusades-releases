@@ -1,0 +1,37 @@
+{
+  "version": "1.4.0",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.264",
+  "distribution": "online-bootstrap",
+  "bootstrap_files": [
+    {
+      "path": "DREAMS-AND-CRUSADES-README.md",
+      "size": 3474,
+      "sha256": "8b1b6523e18f583ee054ff17992d28bc17afab8eddd4f3bc8d9d5b1c33c9b911"
+    },
+    {
+      "path": "automodpack/.private/automodpack-known-hosts.json",
+      "size": 109,
+      "sha256": "41b01ba59cc2cdea208aeca265a1f2a6219888671647f7d87ab4341c4a6241fa"
+    },
+    {
+      "path": "automodpack/automodpack-client.json",
+      "size": 276,
+      "sha256": "79cd9a878530875e54de10fe01d9199a18887d55be615a04d12904e233c76257"
+    },
+    {
+      "path": "mods/automodpack-mc1.21.1-neoforge-4.0.7.jar",
+      "size": 15548826,
+      "sha256": "63039b382497ea072e61fb90d1abb97a0b9fc531040703d4bd9da916f3446ae1"
+    }
+  ],
+  "cloud_manifest_snapshot": {
+    "game_endpoint": "110.42.10.112:6069",
+    "modpack_endpoint": "110.42.10.112:6073",
+    "manifest_name": "dreams-and-crusades-cloud-pilot",
+    "manifest_sha256": "b95d57ca3291d740f23101d98cb2eaf38e590fc9414435decae80c1e85924740",
+    "managed_files": 4634,
+    "managed_mod_jars": 145,
+    "managed_uncompressed_bytes": 645034128
+  }
+}

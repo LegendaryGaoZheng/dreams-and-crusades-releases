@@ -1,0 +1,4 @@
+8b1b6523e18f583ee054ff17992d28bc17afab8eddd4f3bc8d9d5b1c33c9b911  CHANGELOG.md
+dc40755116694f4248796e56a38d452bd0b6217dd7a30ddc77069efa2a91176f  client-files.json
+f7c80b643b814cc00dbadb94d6a2bed8061bc9aae94c80f188fd29f6b10e662d  dreams-and-crusades-1.4.0-bootstrap.zip
+d46f0eba445a408c16b146bbf633fe9e34e8d9b7ab7399dc47c83f2172db6ffd  dreams-and-crusades-1.4.0-online.mrpack
